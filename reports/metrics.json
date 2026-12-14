@@ -1,0 +1,65 @@
+{
+  "corpus_kind": "16 original authored educational passages",
+  "qa_kind": "12 development and 12 held-out authored questions",
+  "selected_method": "lexical",
+  "selected_threshold": 0.05,
+  "development": {
+    "lexical": {
+      "questions": 12,
+      "answerable_questions": 8,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "mrr": 1.0,
+      "answerability_accuracy": 1.0,
+      "unanswerable_false_accept_rate": 0.0
+    },
+    "lsa": {
+      "questions": 12,
+      "answerable_questions": 8,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "mrr": 1.0,
+      "answerability_accuracy": 1.0,
+      "unanswerable_false_accept_rate": 0.0
+    },
+    "hybrid": {
+      "questions": 12,
+      "answerable_questions": 8,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "mrr": 1.0,
+      "answerability_accuracy": 1.0,
+      "unanswerable_false_accept_rate": 0.0
+    }
+  },
+  "test": {
+    "lexical": {
+      "questions": 12,
+      "answerable_questions": 8,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "mrr": 1.0,
+      "answerability_accuracy": 0.8333333333333334,
+      "unanswerable_false_accept_rate": 0.5
+    },
+    "lsa": {
+      "questions": 12,
+      "answerable_questions": 8,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "mrr": 1.0,
+      "answerability_accuracy": 0.8333333333333334,
+      "unanswerable_false_accept_rate": 0.5
+    },
+    "hybrid": {
+      "questions": 12,
+      "answerable_questions": 8,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "mrr": 1.0,
+      "answerability_accuracy": 0.8333333333333334,
+      "unanswerable_false_accept_rate": 0.5
+    }
+  },
+  "note": "Threshold chosen with selected method on development only; other method threshold results are not independently optimized."
+}
